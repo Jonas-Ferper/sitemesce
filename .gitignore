@@ -37,3 +37,7 @@ build/
 *.tmp
 *.bak
 .DS_Store
+
+# Documentação mantida somente localmente
+*.md
+*.pdf
