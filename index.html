@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f2">
+  <meta name="color-scheme" content="light dark">
+  <script src="tema.js?v=2"></script>
+  <meta
+    name="description"
+    content="Ministros Extraordinários da Sagrada Comunhão da Paróquia São Francisco de Assis, em Junco, Picos, Piauí: catálogo dos ministros, agenda de serviços ao altar, guia de formação e documentos fundamentais."
+  >
+  <meta property="og:title" content="MESCE: Paróquia São Francisco de Assis">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="index.html">
+  <meta property="og:description" content="Ministros Extraordinários da Sagrada Comunhão da Paróquia São Francisco de Assis, em Junco, Picos, Piauí: catálogo dos ministros, agenda de serviços ao altar, guia de formação e documentos fundamentais.">
+  <meta property="og:image" content="mesce_logo.svg">
+  <meta property="og:image:alt" content="Logotipo do MESCE">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MESCE: Paróquia São Francisco de Assis">
+  <meta name="twitter:description" content="Catálogo dos ministros, agenda de serviços ao altar e documentos fundamentais.">
+  <meta name="twitter:image" content="mesce_logo.svg">
+  <link rel="canonical" href="index.html">
+  <title>MESCE: Paróquia São Francisco de Assis</title>
+  <link rel="icon" type="image/svg+xml" href="mesce_logo.svg">
+  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="inicio.css?v=6">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="marca" href="index.html">
+        <img
+          class="marca__logo"
+          src="mesce_logo_cabecalho.svg"
+          alt="Logotipo do MESCE — Ministros Extraordinários da Sagrada Comunhão"
+          width="50"
+          height="71"
+        >
+        <span class="marca__texto">
+          <span class="marca__nome">MESCE</span>
+          <span class="marca__paroquia">
+            Diocese de Picos<br>
+            Paróquia São Francisco de Assis<br>
+            Junco, Picos, Piauí
+          </span>
+        </span>
+      </a>
+
+      <nav class="destaques-navegacao" aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-botao"
+          id="menu-botao"
+          aria-expanded="false"
+          aria-controls="menu-lista"
+        >
+          <svg class="menu-icones-abrir" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg class="menu-icones-fechar" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+        <ul class="menu-lista" id="menu-lista">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="ministros.html">Ministros</a></li>
+          <li><a href="agenda.html">Agenda</a></li>
+          <li class="menu-item--submenu">
+            <a href="formacao.html">Formação</a>
+            <button
+              type="button"
+              class="submenu-botao"
+              aria-expanded="false"
+              aria-controls="submenu-formacao"
+              aria-label="Abrir submenu de Formação"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <ul class="submenu" id="submenu-formacao" aria-label="Partes da Formação">
+              <li><a href="formacao.html#parte-a-espiritualidade-do-mesce">Espiritualidade</a></li>
+              <li><a href="formacao.html#parte-o-servico-do-mesce">Serviço</a></li>
+              <li><a href="formacao.html#parte-a-pratica-liturgica-e-pastoral-do-mesce">Prática</a></li>
+            </ul>
+          </li>
+          <li><a href="documentos.html">Documentos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão de tema (lua/sol) -->
+      <button
+        type="button"
+        class="theme-toggle"
+        aria-label="Alternar entre modo claro e escuro"
+        aria-pressed="false"
+        data-theme-toggle
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg
+          style="display: none"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <noscript>
+      <div class="estado estado--erro" role="alert">
+        <p class="estado__titulo">JavaScript necessário</p>
+        <p>Ative o JavaScript no navegador para visualizar a apresentação fotográfica dos ministros e ouvir a trilha sonora.</p>
+      </div>
+    </noscript>
+    <section class="pagina-topo container">
+      <div class="cabertura">
+        <div>
+          <h1>MESCE</h1>
+          <h2 class="pagina-topo__subtitulo">Ministério Extraordinário da Sagrada Comunhão Eucarística</h2>
+          <p class="pagina-topo__texto">
+            O Ministério Extraordinário da Sagrada Comunhão Eucarística (MESCE) reúne fiéis da
+            <strong>Diocese de Picos</strong>, na <strong>Paróquia São Francisco de Assis</strong>, chamados a exercer um serviço de
+            comunhão eclesial, colaborando com os sacerdotes na distribuição da Sagrada Eucaristia
+            durante as celebrações litúrgicas e, conforme as orientações pastorais da Igreja, levando
+            a Comunhão aos irmãos enfermos ou impedidos de participar presencialmente da Santa Missa.
+          </p>
+          <p class="pagina-topo__texto">
+            Este espaço é dedicado à vida e à organização do ministério em nossa comunidade paroquial,
+            reunindo informações sobre seus membros, escalas de serviço, agenda de atividades e
+            documentos que orientam sua espiritualidade, formação e missão na Igreja.
+          </p>
+        </div>
+        <div class="cabertura__logo carrossel" id="carrossel" role="group" tabindex="0" data-ativo="false" aria-label="Apresentação fotográfica dos ministros, com rotação automática a cada 3,3 segundos">
+          <img
+            class="carrossel__fundo"
+            id="carrossel-logo"
+            src="mesce_logo.svg"
+            alt="Logotipo do MESCE: cálice dourado acolhido por mãos, com a inscrição MESCE — Diocese de Picos — Paróquia São Francisco de Assis — Junco, Picos, Piauí"
+            width="200"
+            height="292"
+            decoding="async"
+          >
+          <div class="carrossel__stage" id="carrossel-stage"></div>
+          <div class="carrossel__controls" role="group" aria-label="Navegação da apresentação fotográfica" hidden>
+            <button type="button" class="carrossel__arrow carrossel__arrow--prev" aria-label="Slide anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button type="button" class="carrossel__arrow carrossel__arrow--next" aria-label="Próximo slide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button type="button" class="carrossel__pausa" aria-label="Pausar apresentação" aria-pressed="false" hidden>
+              <svg class="carrossel__icone-pausa" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM15 5h4v14h-4z"/></svg>
+              <svg class="carrossel__icone-retomar" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg>
+            </button>
+          </div>
+          <p class="carrossel__legenda" id="carrossel-legenda" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="liturgia-dia" aria-labelledby="liturgia-dia-titulo">
+      <div class="container liturgia-dia__interno">
+        <header class="liturgia-dia__cabecalho">
+          <div>
+            <h2 id="liturgia-dia-titulo">Liturgia do dia</h2>
+            <p>Calendário litúrgico da Igreja no Brasil</p>
+          </div>
+          <nav class="liturgia-dia__navegacao" aria-label="Navegar entre os dias">
+            <button class="btn btn--sec" id="liturgia-dia-anterior" type="button" aria-label="Ver o dia anterior">
+              <span aria-hidden="true">←</span> Dia anterior
+            </button>
+            <button class="btn btn--sec" id="liturgia-dia-proximo" type="button" aria-label="Ver o próximo dia">
+              Próximo dia <span aria-hidden="true">→</span>
+            </button>
+          </nav>
+        </header>
+
+        <p class="liturgia-dia__estado" id="liturgia-dia-estado" role="status" aria-live="polite">
+          Carregando as informações litúrgicas de hoje…
+        </p>
+
+        <div class="liturgia-dia__registro" id="liturgia-dia-registro" hidden>
+          <time class="liturgia-dia__data" id="liturgia-dia-data">
+            <span class="liturgia-dia__numero" id="liturgia-dia-numero"></span>
+            <span class="liturgia-dia__semana" id="liturgia-dia-semana"></span>
+            <span class="liturgia-dia__mes-ano" id="liturgia-dia-mes-ano"></span>
+          </time>
+
+          <div class="liturgia-dia__detalhes">
+            <h3 class="liturgia-dia__celebracao" id="liturgia-dia-celebracao"></h3>
+            <dl class="liturgia-dia__dados" id="liturgia-dia-dados"></dl>
+            <dl class="liturgia-dia__leituras" id="liturgia-dia-leituras" aria-label="Referências bíblicas do dia"></dl>
+            <details class="liturgia-dia__outras" id="liturgia-dia-outras" hidden>
+              <summary id="liturgia-dia-outras-titulo">Outras opções do lecionário</summary>
+              <div class="liturgia-dia__outras-conteudo" id="liturgia-dia-outras-conteudo"></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape">
+    <section class="music-player" role="region" aria-label="Player de músicas">
+      <div class="music-player__faixa">
+        <span class="music-player__selo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 18V5l11-2v13M9 10l11-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>
+        </span>
+        <div class="music-player__info" aria-live="polite">
+          <span class="music-player__rotulo">Agora tocando</span>
+          <span class="music-player__titulo" id="music-titulo">Buscando faixa…</span>
+          <span class="music-player__artista" id="music-artista"></span>
+        </div>
+      </div>
+      <div class="music-player__controles">
+        <button type="button" class="music-player__botao music-player__botao--play" id="music-play" aria-label="Tocar" title="Tocar/Parar (Shift+Alt+Space)">
+          <svg class="music-player__icone-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="music-player__icone-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 6h12v12H6z"/></svg>
+        </button>
+      </div>
+      <div class="music-player__volume">
+        <button type="button" class="music-player__botao music-player__botao--volume" id="music-volume-btn" aria-label="Silenciar/ativar som" title="Mute (Shift+Alt+M)">
+          <svg class="music-player__icone-volume" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+          <svg class="music-player__icone-mudo" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+        </button>
+        <input type="range" class="music-player__volume-slider" id="music-volume" min="0" max="1" step="0.05" value="0.7" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
+      </div>
+      <span class="music-player__estado" id="music-status" role="status" aria-live="polite">Pronto para ouvir</span>
+    </section>
+
+    <div class="container rodape__interno">
+      <div class="rodape__marca">
+        <span class="rodape__selo" aria-hidden="true">
+          <img class="rodape__logo" src="mesce_logo.svg" alt="" width="36" height="53">
+        </span>
+        <div>
+          <p class="rodape__titulo">MESCE · Ministros Extraordinários da Sagrada Comunhão</p>
+          <p>Paróquia São Francisco de Assis · Junco, Picos, PI</p>
+          <p class="rodape__credito">Criação: <a href="https://www.instagram.com/jonasfp17/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Jonas Pereira, @jonasfp17 (abre em nova aba)">Jonas Pereira / @jonasfp17</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="comum.js?v=11"></script>
+  <script src="radio-config.js?v=1"></script>
+  <script src="music-player.js?v=10"></script>
+  <script src="inicio.js?v=5"></script>
+</body>
+</html>

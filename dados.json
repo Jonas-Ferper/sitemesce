@@ -1,0 +1,1176 @@
+{
+  "gerado_em": "2026-11-04T12:55:23-03:00",
+  "fonte": "Metadados das fotografias lidos com ExifTool; pessoas sem foto completadas pela agenda/agenda.json",
+  "total": 95,
+  "comunidades": [
+    "Bugi dos Almondes",
+    "Catavento",
+    "Cipaúba",
+    "Cohab",
+    "Condurú",
+    "DNER",
+    "Jardim Natal",
+    "Lagoa Grande",
+    "Malhada Grande",
+    "Morrinhos",
+    "Morro da AABB",
+    "Pantanal",
+    "Paraibinha",
+    "Parque de Exposição",
+    "Pedrinhas",
+    "Ponta d’Água",
+    "Riacho Vermelho",
+    "Samambaia I",
+    "Samambaia II",
+    "Sede da Paróquia",
+    "Valparaíso"
+  ],
+  "ministros": [
+    {
+      "id": "mesce-528f4de08317",
+      "tratamento": "Joselita",
+      "comunidade": "Bugi dos Almondes",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/joselita.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-3f2b4b52277f",
+      "tratamento": "Maria Luzia",
+      "comunidade": "Bugi dos Almondes",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-luzia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-b0444d978f67",
+      "tratamento": "Verônica",
+      "comunidade": "Bugi dos Almondes",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/veronica.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-f581fc128601",
+      "tratamento": "Vitória",
+      "comunidade": "Bugi dos Almondes",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/vitoria.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ea8deb25d077",
+      "tratamento": "Anaíde",
+      "comunidade": "Catavento",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/anaide.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-089ddded96cf",
+      "tratamento": "Cruzinha",
+      "comunidade": "Catavento",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/cruzinha.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-bb8b849c4e08",
+      "tratamento": "Eliana",
+      "comunidade": "Catavento",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/eliana.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-6c6f20e1ce9f",
+      "tratamento": "Francinete",
+      "comunidade": "Catavento",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francinete.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-01ad459c03d0",
+      "tratamento": "Roberto",
+      "comunidade": "Catavento",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/roberto.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-781080d1dee6",
+      "tratamento": "Bruna",
+      "comunidade": "Cipaúba",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/bruna.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-16ca6ad4ad7f",
+      "tratamento": "Socorrinha",
+      "comunidade": "Cipaúba",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/socorrinha.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-5b8ca8d6487d",
+      "tratamento": "Thaís",
+      "comunidade": "Cipaúba",
+      "comunidade_pasta": "",
+      "imagem": "",
+      "origem": {
+        "tratamento": "agenda/agenda.json",
+        "comunidade": "agenda/agenda.json"
+      },
+      "avisos": [
+        "Sem fotografia local correspondente em img_min/perfis; o site exibirá as iniciais."
+      ]
+    },
+    {
+      "id": "mesce-c30c53d38abd",
+      "tratamento": "Bernadete",
+      "comunidade": "Cohab",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/bernadete.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-c191779e67fc",
+      "tratamento": "Cléria",
+      "comunidade": "Cohab",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/cleria.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-0f78c890f66a",
+      "tratamento": "Erizete",
+      "comunidade": "Cohab",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/erizete.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-24ccd5ecbbd1",
+      "tratamento": "Francisca Matias",
+      "comunidade": "Cohab",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francisca-matias.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-491f5cb91d97",
+      "tratamento": "Maria Fátima",
+      "comunidade": "Cohab",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-fatima.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-e3f19dbeadd9",
+      "tratamento": "Socorro Santana",
+      "comunidade": "Cohab",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/socorro-santana.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-0d54a8985f41",
+      "tratamento": "Auristela",
+      "comunidade": "Condurú",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/auristela.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-2a2cb202558a",
+      "tratamento": "Marlene",
+      "comunidade": "DNER",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/marlene.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-4c3dcd9d874d",
+      "tratamento": "Tereza",
+      "comunidade": "DNER",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/tereza.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-d6b40dd5a626",
+      "tratamento": "Waléria",
+      "comunidade": "DNER",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/waleria.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-099e18f57de0",
+      "tratamento": "Eliane",
+      "comunidade": "Jardim Natal",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/eliane.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-e7b7a81ac17b",
+      "tratamento": "Magda",
+      "comunidade": "Jardim Natal",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/magda.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-8d9a50197aa3",
+      "tratamento": "Maria Betânia",
+      "comunidade": "Jardim Natal",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-betania.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-79f7f0856be6",
+      "tratamento": "Alexsandra",
+      "comunidade": "Lagoa Grande",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/alexsandra.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-8459d3476341",
+      "tratamento": "Islane",
+      "comunidade": "Lagoa Grande",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/islane.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-512ef699502b",
+      "tratamento": "Mykael",
+      "comunidade": "Lagoa Grande",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/mykael.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ce71c080fd34",
+      "tratamento": "Edite",
+      "comunidade": "Malhada Grande",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/edite.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-be87709a99e6",
+      "tratamento": "Zilda",
+      "comunidade": "Malhada Grande",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/zilda.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-3d8786d33820",
+      "tratamento": "Gabriela",
+      "comunidade": "Morrinhos",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/gabriela.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ea499ef24d54",
+      "tratamento": "Joseane",
+      "comunidade": "Morrinhos",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/joseane.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-bfc0c6b931f2",
+      "tratamento": "Maria Lêda",
+      "comunidade": "Morrinhos",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-leda.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-dd1eef766a91",
+      "tratamento": "Marinalda",
+      "comunidade": "Morrinhos",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/marinalda.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-409f5da39fff",
+      "tratamento": "Vandeilton",
+      "comunidade": "Morrinhos",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/vandeilton.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-2d35093f4d5c",
+      "tratamento": "Francisca Angelita",
+      "comunidade": "Morro da AABB",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francisca-angelita.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-42649c80d94c",
+      "tratamento": "Marciano",
+      "comunidade": "Morro da AABB",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/marciano.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-fff6580f3ccd",
+      "tratamento": "Ana Lúcia",
+      "comunidade": "Pantanal",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/ana-lucia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-3443847c482d",
+      "tratamento": "Maria José",
+      "comunidade": "Pantanal",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-jose.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-e6d483e4e9a1",
+      "tratamento": "Hortência",
+      "comunidade": "Paraibinha",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/hortencia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-46f4299fd6f9",
+      "tratamento": "Luísa",
+      "comunidade": "Paraibinha",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/luisa.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ffee46d041e7",
+      "tratamento": "Maria Conceição",
+      "comunidade": "Paraibinha",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-conceicao.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-6af21b921957",
+      "tratamento": "Dalvina",
+      "comunidade": "Parque de Exposição",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/dalvina.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-cda67a4f82d4",
+      "tratamento": "Delaíde",
+      "comunidade": "Parque de Exposição",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/delaide.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-745695631fc1",
+      "tratamento": "Doralice",
+      "comunidade": "Parque de Exposição",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/doralice.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-39db8783df25",
+      "tratamento": "Iraci",
+      "comunidade": "Parque de Exposição",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/iraci.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-08518a177357",
+      "tratamento": "Luiz",
+      "comunidade": "Parque de Exposição",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/luiz.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-e067b25c68d9",
+      "tratamento": "Celsa",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/celsa.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-a9441bf44962",
+      "tratamento": "Edna",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/edna.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-8216e55bc941",
+      "tratamento": "Francisca Adelina",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francisca-adelina.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-542791d58d2c",
+      "tratamento": "Francisleide",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francisleide.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-229aa01fb071",
+      "tratamento": "Glécia",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/glecia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ceeea97af804",
+      "tratamento": "Jocilene",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/jocilene.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-42575b8b5942",
+      "tratamento": "Lairson",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/lairson.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-fd1552f365d0",
+      "tratamento": "Nina",
+      "comunidade": "Pedrinhas",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/nina.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-0e9401d1d6ce",
+      "tratamento": "Eliana Luz",
+      "comunidade": "Ponta d’Água",
+      "comunidade_pasta": "",
+      "imagem": "",
+      "origem": {
+        "tratamento": "agenda/agenda.json",
+        "comunidade": "agenda/agenda.json"
+      },
+      "avisos": [
+        "Sem fotografia local correspondente em img_min/perfis; o site exibirá as iniciais."
+      ]
+    },
+    {
+      "id": "mesce-00e9d529e81f",
+      "tratamento": "Rita de Cássia",
+      "comunidade": "Ponta d’Água",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/rita-de-cassia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-bdc583b00dac",
+      "tratamento": "Albertina",
+      "comunidade": "Riacho Vermelho",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/albertina.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-10317b05360b",
+      "tratamento": "Ana Joaquina",
+      "comunidade": "Riacho Vermelho",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/ana-joaquina.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-2e1bc1b47524",
+      "tratamento": "Diuva",
+      "comunidade": "Riacho Vermelho",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/diuva.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-a2eb103f91fb",
+      "tratamento": "Maria Joaquina",
+      "comunidade": "Samambaia I",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-joaquina.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-957f1b0865b5",
+      "tratamento": "Rodrigo",
+      "comunidade": "Samambaia I",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/rodrigo.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-d9a24516c7b1",
+      "tratamento": "Valdeci",
+      "comunidade": "Samambaia I",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/valdeci.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-1912f8309342",
+      "tratamento": "Carol",
+      "comunidade": "Samambaia II",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/carol.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-053cd80011a6",
+      "tratamento": "Roselândia",
+      "comunidade": "Samambaia II",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/roselandia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-568d2a48cdb7",
+      "tratamento": "Sandriel",
+      "comunidade": "Samambaia II",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/sandriel.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-e2810fefab22",
+      "tratamento": "Alice Moura",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/alice-moura.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-362f33dba37b",
+      "tratamento": "Alice Rocha",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/alice-rocha.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-1c2f69b2423d",
+      "tratamento": "Alzeni",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/alzeni.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-0f615380f90b",
+      "tratamento": "Edilane",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/edilane.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-17e32aee3c7d",
+      "tratamento": "Francisca Chagas",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francisca-chagas.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-d2b06f0a2aa9",
+      "tratamento": "Francisca Maria",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/francisca-maria.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-4413f153c373",
+      "tratamento": "Gabriely",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/gabriely.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-c135ff6b3df3",
+      "tratamento": "Ivanete",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/ivanete.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ffd0ded96ac4",
+      "tratamento": "Jhonathas",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/jhonathas.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-e5c20d7ce19a",
+      "tratamento": "Jonas",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/jonas.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-668e224f7f9d",
+      "tratamento": "José Airton",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/jose-airton.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-4affccda49ba",
+      "tratamento": "Kassiana",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/kassiana.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-71a69bdd5d94",
+      "tratamento": "Kelma",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/kelma.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-d0feb04b2709",
+      "tratamento": "Lany",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/lany.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-68c8a72248f5",
+      "tratamento": "Lucélia",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/lucelia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-f95b54866bac",
+      "tratamento": "Lucianny",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/lucianny.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-fd7f1a05c8ab",
+      "tratamento": "Lucinalva",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/lucinalva.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-c1fa86def0b2",
+      "tratamento": "Marcos Mateus",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/marcos-mateus.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-ab0428b4d05d",
+      "tratamento": "Maria Antônia",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-antonia.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-80616b8a9aea",
+      "tratamento": "Maria Odete",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-odete.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-5e5704e6eeae",
+      "tratamento": "Maria Silva",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/maria-silva.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-6bf0793a14a9",
+      "tratamento": "Natanael",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/natanael.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-f626ad0bce0f",
+      "tratamento": "Neusinha",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/neusinha.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-7da12f8563d7",
+      "tratamento": "Paulo",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/paulo.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-4000cfacf77a",
+      "tratamento": "Rosa",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/rosa.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-0c0a9e74a7f7",
+      "tratamento": "Valneide",
+      "comunidade": "Sede da Paróquia",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/valneide.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-0daa382a1d51",
+      "tratamento": "Maria Leni",
+      "comunidade": "Valparaíso",
+      "comunidade_pasta": "",
+      "imagem": "",
+      "origem": {
+        "tratamento": "agenda/agenda.json",
+        "comunidade": "agenda/agenda.json"
+      },
+      "avisos": [
+        "Sem fotografia local correspondente em img_min/perfis; o site exibirá as iniciais."
+      ]
+    },
+    {
+      "id": "mesce-5e62543b0b4d",
+      "tratamento": "Valmir",
+      "comunidade": "Valparaíso",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/valmir.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    },
+    {
+      "id": "mesce-60189b343d23",
+      "tratamento": "Zilvanete",
+      "comunidade": "Valparaíso",
+      "comunidade_pasta": "ministros",
+      "imagem": "img_min/perfis/ministros/zilvanete.webp",
+      "origem": {
+        "tratamento": "XMP-dc:Title",
+        "comunidade": "XMP-dc:Title"
+      },
+      "avisos": []
+    }
+  ]
+}

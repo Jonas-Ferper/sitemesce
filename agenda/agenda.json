@@ -1,0 +1,985 @@
+{
+  "ministros": [
+    {
+      "id": "m1",
+      "nomeExibicao": "Albertina",
+      "comunidade": "Riacho Vermelho",
+      "foto": "cadastro:1793548785208-foto_16.png",
+      "ativo": true
+    },
+    {
+      "id": "m2",
+      "nomeExibicao": "Alexsandra",
+      "comunidade": "Lagoa Grande",
+      "foto": "cadastro:1793563052384-retrato-feminino-em-uniforme-mesce-(2).png",
+      "ativo": true
+    },
+    {
+      "id": "m3",
+      "nomeExibicao": "Alice Moura",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793548823130-foto_51.png",
+      "ativo": true
+    },
+    {
+      "id": "m4",
+      "nomeExibicao": "Alice Rocha",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793548759676-foto_42.png",
+      "ativo": true
+    },
+    {
+      "id": "m5",
+      "nomeExibicao": "Alzeni",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793563063448-retrato-feminino-em-uniforme-mesce-(1).png",
+      "ativo": true
+    },
+    {
+      "id": "m6",
+      "nomeExibicao": "Carol",
+      "comunidade": "Samambaia II",
+      "foto": "cadastro:1793548869713-foto_33.png",
+      "ativo": true
+    },
+    {
+      "id": "m7",
+      "nomeExibicao": "Anaíde",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793549254810-foto_03.png",
+      "ativo": true
+    },
+    {
+      "id": "m8",
+      "nomeExibicao": "Ana Joaquina",
+      "comunidade": "Riacho Vermelho",
+      "foto": "cadastro:1793548931492-foto_36.png",
+      "ativo": true
+    },
+    {
+      "id": "m9",
+      "nomeExibicao": "Ana Lúcia",
+      "comunidade": "Pantanal",
+      "foto": "cadastro:1793549193985-foto_07.png",
+      "ativo": true
+    },
+    {
+      "id": "m10",
+      "nomeExibicao": "Auristela",
+      "comunidade": "Condurú",
+      "foto": "cadastro:1793555603996-auristela-(1).png",
+      "ativo": true
+    },
+    {
+      "id": "m11",
+      "nomeExibicao": "Bernadete",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793556442958-foto_49.png",
+      "ativo": true
+    },
+    {
+      "id": "m12",
+      "nomeExibicao": "Bruna",
+      "comunidade": "Cipaúba",
+      "foto": "cadastro:1793549339083-foto_01.png",
+      "ativo": true
+    },
+    {
+      "id": "m13",
+      "nomeExibicao": "Celsa",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793552164728-foto-g13.png",
+      "ativo": true
+    },
+    {
+      "id": "m14",
+      "nomeExibicao": "Cléria",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793552170848-foto-g12.png",
+      "ativo": true
+    },
+    {
+      "id": "m15",
+      "nomeExibicao": "Cruzinha",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793556525976-foto_04.png",
+      "ativo": true
+    },
+    {
+      "id": "m16",
+      "nomeExibicao": "Dalvina",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793549356580-foto_56.png",
+      "ativo": true
+    },
+    {
+      "id": "m17",
+      "nomeExibicao": "Delaíde",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793552288531-foto_35.png",
+      "ativo": true
+    },
+    {
+      "id": "m18",
+      "nomeExibicao": "Diuva",
+      "comunidade": "Riacho Vermelho",
+      "foto": "cadastro:1793552321747-foto_18.png",
+      "ativo": true
+    },
+    {
+      "id": "m19",
+      "nomeExibicao": "Doralice",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793552352900-foto_17.png",
+      "ativo": true
+    },
+    {
+      "id": "m20",
+      "nomeExibicao": "Edilane",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552362580-foto_55.png",
+      "ativo": true
+    },
+    {
+      "id": "m21",
+      "nomeExibicao": "Edite",
+      "comunidade": "Malhada Grande",
+      "foto": "cadastro:1793552411549-foto_37.png",
+      "ativo": true
+    },
+    {
+      "id": "m22",
+      "nomeExibicao": "Edna",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793552426862-foto_20.png",
+      "ativo": true
+    },
+    {
+      "id": "m23",
+      "nomeExibicao": "Eliana Luz",
+      "comunidade": "Ponta d’Água",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m24",
+      "nomeExibicao": "Eliana",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793563082168-retrato-feminino-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m25",
+      "nomeExibicao": "Eliane",
+      "comunidade": "Jardim Natal",
+      "foto": "cadastro:1793562964542-retrato-feminino-em-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m26",
+      "nomeExibicao": "Erizete",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793555944219-foto_50.png",
+      "ativo": true
+    },
+    {
+      "id": "m27",
+      "nomeExibicao": "Francinete",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793550743874-foto_23.png",
+      "ativo": true
+    },
+    {
+      "id": "m28",
+      "nomeExibicao": "Francisca Adelina",
+      "comunidade": "Pedrinhas",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m29",
+      "nomeExibicao": "Francisca Angelita",
+      "comunidade": "Morro da AABB",
+      "foto": "cadastro:1793552490911-foto_27.png",
+      "ativo": true
+    },
+    {
+      "id": "m30",
+      "nomeExibicao": "Francisca Chagas",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552706931-foto_11.png",
+      "ativo": true
+    },
+    {
+      "id": "m31",
+      "nomeExibicao": "Francisca Maria",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552730931-foto_39.png",
+      "ativo": true
+    },
+    {
+      "id": "m32",
+      "nomeExibicao": "Francisca Matias",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793559120547-retrato-feminino-com-uniforme-mesce-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m33",
+      "nomeExibicao": "Francisleide",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793716328189-retrato-feminino-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m34",
+      "nomeExibicao": "Gabriela",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793556635978-foto_12.png",
+      "ativo": true
+    },
+    {
+      "id": "m35",
+      "nomeExibicao": "Gabriely",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552750308-foto_19.png",
+      "ativo": true
+    },
+    {
+      "id": "m36",
+      "nomeExibicao": "Glécia",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793552789157-foto_10.png",
+      "ativo": true
+    },
+    {
+      "id": "m37",
+      "nomeExibicao": "Hortência",
+      "comunidade": "Paraibinha",
+      "foto": "cadastro:1793555870650-foto_54.png",
+      "ativo": true
+    },
+    {
+      "id": "m38",
+      "nomeExibicao": "Iraci",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793555883578-foto_21.png",
+      "ativo": true
+    },
+    {
+      "id": "m39",
+      "nomeExibicao": "Islane",
+      "comunidade": "Lagoa Grande",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m40",
+      "nomeExibicao": "Ivanete",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793555996941-foto_29.png",
+      "ativo": true
+    },
+    {
+      "id": "m41",
+      "nomeExibicao": "Jhonathas",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556008973-foto_62.png",
+      "ativo": true
+    },
+    {
+      "id": "m42",
+      "nomeExibicao": "Jocilene",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793559138262-retrato-fiel-em-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m43",
+      "nomeExibicao": "Jonas",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556022741-foto_64.png",
+      "ativo": true
+    },
+    {
+      "id": "m44",
+      "nomeExibicao": "José Airton",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793563002854-retrato-isolado-com-uniforme-branco.png",
+      "ativo": true
+    },
+    {
+      "id": "m45",
+      "nomeExibicao": "Joseane",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793559152243-retrato-em-uniforme-mesce,-fundo-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m46",
+      "nomeExibicao": "Joselita",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793563013831-joselita-no-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m47",
+      "nomeExibicao": "Kassiana",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556115270-foto_47.png",
+      "ativo": true
+    },
+    {
+      "id": "m48",
+      "nomeExibicao": "Kelma",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556138383-foto_15.png",
+      "ativo": true
+    },
+    {
+      "id": "m49",
+      "nomeExibicao": "Lairson",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793563022959-homem-com-paletã³-branco-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m50",
+      "nomeExibicao": "Lany",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793557256168-foto_30.png",
+      "ativo": true
+    },
+    {
+      "id": "m51",
+      "nomeExibicao": "Lucélia",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556156104-foto_31.png",
+      "ativo": true
+    },
+    {
+      "id": "m52",
+      "nomeExibicao": "Lucianny",
+      "comunidade": "Sede da Paróquia",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m53",
+      "nomeExibicao": "Lucinalva",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556228877-foto_45.png",
+      "ativo": true
+    },
+    {
+      "id": "m54",
+      "nomeExibicao": "Luísa",
+      "comunidade": "Paraibinha",
+      "foto": "cadastro:1793556260106-foto_40.png",
+      "ativo": true
+    },
+    {
+      "id": "m55",
+      "nomeExibicao": "Luiz",
+      "comunidade": "Parque de Exposição",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m56",
+      "nomeExibicao": "Magda",
+      "comunidade": "Jardim Natal",
+      "foto": "cadastro:1793563031943-magda-em-blazer-branco-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m57",
+      "nomeExibicao": "Marciano",
+      "comunidade": "Morro da AABB",
+      "foto": "cadastro:1793563039255-paletã³-branco-com-retrato-recortado.png",
+      "ativo": true
+    },
+    {
+      "id": "m58",
+      "nomeExibicao": "Marcos Mateus",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793715222002-retrato-masculino-com-paletã³-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m59",
+      "nomeExibicao": "Maria Antônia",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793563068840-maria-antonia-com-blazer-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m60",
+      "nomeExibicao": "Maria Betânia",
+      "comunidade": "Jardim Natal",
+      "foto": "cadastro:1793556470647-foto_46.png",
+      "ativo": true
+    },
+    {
+      "id": "m61",
+      "nomeExibicao": "Maria Conceição",
+      "comunidade": "Paraibinha",
+      "foto": "cadastro:1793556509791-foto_53.png",
+      "ativo": true
+    },
+    {
+      "id": "m62",
+      "nomeExibicao": "Maria Fátima",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793556621298-foto_48.png",
+      "ativo": true
+    },
+    {
+      "id": "m63",
+      "nomeExibicao": "Maria Joaquina",
+      "comunidade": "Samambaia I",
+      "foto": "cadastro:1793563108169-retrato-feminino-com-blazer-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m64",
+      "nomeExibicao": "Maria José",
+      "comunidade": "Pantanal",
+      "foto": "cadastro:1793556647842-foto_06.png",
+      "ativo": true
+    },
+    {
+      "id": "m65",
+      "nomeExibicao": "Maria Lêda",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793556660339-foto_14.png",
+      "ativo": true
+    },
+    {
+      "id": "m66",
+      "nomeExibicao": "Maria Leni",
+      "comunidade": "Valparaíso",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m67",
+      "nomeExibicao": "Maria Luzia",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793556688619-foto_24.png",
+      "ativo": true
+    },
+    {
+      "id": "m68",
+      "nomeExibicao": "Maria Odete",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556818662-foto_09.png",
+      "ativo": true
+    },
+    {
+      "id": "m69",
+      "nomeExibicao": "Maria Silva",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556823910-foto_02.png",
+      "ativo": true
+    },
+    {
+      "id": "m70",
+      "nomeExibicao": "Marinalda",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793556833865-foto_13.png",
+      "ativo": true
+    },
+    {
+      "id": "m71",
+      "nomeExibicao": "Marlene",
+      "comunidade": "DNER",
+      "foto": "cadastro:1793556853119-foto_22.png",
+      "ativo": true
+    },
+    {
+      "id": "m72",
+      "nomeExibicao": "Mykael",
+      "comunidade": "Lagoa Grande",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m73",
+      "nomeExibicao": "Natanael",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556868071-foto_58.png",
+      "ativo": true
+    },
+    {
+      "id": "m74",
+      "nomeExibicao": "Neusinha",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556702891-foto_08.png",
+      "ativo": true
+    },
+    {
+      "id": "m75",
+      "nomeExibicao": "Nina",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793556797334-foto_05.png",
+      "ativo": true
+    },
+    {
+      "id": "m76",
+      "nomeExibicao": "Paulo",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556876815-foto_59.png",
+      "ativo": true
+    },
+    {
+      "id": "m77",
+      "nomeExibicao": "Rita de Cássia",
+      "comunidade": "Ponta d’Água",
+      "foto": "cadastro:1793556921128-foto_25.png",
+      "ativo": true
+    },
+    {
+      "id": "m78",
+      "nomeExibicao": "Roberto",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793556930385-foto_57.png",
+      "ativo": true
+    },
+    {
+      "id": "m79",
+      "nomeExibicao": "Rodrigo",
+      "comunidade": "Samambaia I",
+      "foto": "cadastro:1793556938001-foto_63.png",
+      "ativo": true
+    },
+    {
+      "id": "m80",
+      "nomeExibicao": "Rosa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556963529-foto_32.png",
+      "ativo": true
+    },
+    {
+      "id": "m81",
+      "nomeExibicao": "Roselândia",
+      "comunidade": "Samambaia II",
+      "foto": "cadastro:1793556977250-foto_28.png",
+      "ativo": true
+    },
+    {
+      "id": "m82",
+      "nomeExibicao": "Sandriel",
+      "comunidade": "Samambaia II",
+      "foto": "cadastro:1793556985298-foto_60.png",
+      "ativo": true
+    },
+    {
+      "id": "m83",
+      "nomeExibicao": "Socorrinha",
+      "comunidade": "Cipaúba",
+      "foto": "cadastro:1793556546256-foto_43.png",
+      "ativo": true
+    },
+    {
+      "id": "m84",
+      "nomeExibicao": "Socorro Santana",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793556579945-foto_52.png",
+      "ativo": true
+    },
+    {
+      "id": "m85",
+      "nomeExibicao": "Tereza",
+      "comunidade": "DNER",
+      "foto": "cadastro:1793557083812-foto_53.png",
+      "ativo": true
+    },
+    {
+      "id": "m86",
+      "nomeExibicao": "Thaís",
+      "comunidade": "Cipaúba",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m87",
+      "nomeExibicao": "Valdeci",
+      "comunidade": "Samambaia I",
+      "foto": "cadastro:1793563129681-retrato-em-blazer-branco-sobre-fundo-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m88",
+      "nomeExibicao": "Valneide",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793557190062-foto_41.png",
+      "ativo": true
+    },
+    {
+      "id": "m89",
+      "nomeExibicao": "Vandeilton",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793563140810-vandeilton-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m90",
+      "nomeExibicao": "Verônica",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793557230815-foto_26.png",
+      "ativo": true
+    },
+    {
+      "id": "m91",
+      "nomeExibicao": "Vitória",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793563156922-retrato-feminino-em-blazer-branco.png",
+      "ativo": true
+    },
+    {
+      "id": "m92",
+      "nomeExibicao": "Waléria",
+      "comunidade": "DNER",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m93",
+      "nomeExibicao": "Zilda",
+      "comunidade": "Malhada Grande",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m94",
+      "nomeExibicao": "Zilvanete",
+      "comunidade": "Valparaíso",
+      "foto": "cadastro:1793564592880-retrato-feminino-em-blazer-institucional.png",
+      "ativo": true
+    }
+  ],
+  "celebracoes": [
+    {
+      "id": "c1793456894010",
+      "data": "2026-11-01",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m40",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m53",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793457017869",
+      "data": "2026-11-01",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m69",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m52",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m30",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m50",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1793457122463",
+      "data": "2026-11-02",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m73",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m31",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793457177912",
+      "data": "2026-11-04",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m68",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m3",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793457376565",
+      "data": "2026-11-08",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m51",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m47",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793457446054",
+      "data": "2026-11-08",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m88",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m35",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m59",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m44",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1793458109124",
+      "data": "2026-11-11",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m48",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m74",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793458176982",
+      "data": "2026-11-15",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m5",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m58",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793458247695",
+      "data": "2026-11-15",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m42",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m49",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m28",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m36",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1793458598414",
+      "data": "2026-11-18",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m4",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m74",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793458919726",
+      "data": "2026-11-22",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m47",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m40",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793458981391",
+      "data": "2026-11-22",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m43",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m20",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m51",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m68",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1793459030568",
+      "data": "2026-11-25",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m48",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m30",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793459141826",
+      "data": "2026-11-29",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m73",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m31",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1793459290214",
+      "data": "2026-11-29",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m41",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m3",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m76",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m80",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    }
+  ],
+  "seedRealizado": true
+}

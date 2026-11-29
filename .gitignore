@@ -1,0 +1,39 @@
+# Sistema operacional / gerenciadores de arquivos
+.DS_Store
+.directory
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependências e artefatos de build (o site não usa build)
+node_modules/
+dist/
+build/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.local-privado.json
+.aws/
+.agents/
+.codex/
+.wrangler/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+.DS_Store

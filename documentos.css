@@ -1,0 +1,75 @@
+/* Hallmark · genre: editorial · theme: brand · redesign: restyle · v2.0.0 */
+/*
+ * MESCE — estilos específicos da página Documentos:
+ * lista de referências bibliográficas do guia de formação.
+ */
+
+.pagina-topo__texto--primeiro {
+  margin-top: 0;
+}
+
+/* ---------- Referências ---------- */
+
+.referencias__titulo {
+  margin: 0 0 var(--space-md);
+  color: var(--verde-escuro);
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.fontes {
+  display: grid;
+  gap: 0;
+  max-width: 68ch;
+  margin: var(--space-md) 0 var(--space-xl);
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--borda);
+}
+
+.fontes li {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: var(--space-sm);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--borda);
+}
+
+.f-num {
+  color: var(--dourado-escuro);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.f-title {
+  margin: 0;
+  color: var(--verde-escuro);
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.f-meta {
+  margin: var(--space-2xs) 0 0;
+  color: var(--texto-suave);
+  font-family: var(--font-body);
+  font-size: 0.87rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.f-meta a {
+  color: var(--verde-escuro);
+}
+
+@media (max-width: 560px) {
+  .fontes li {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+}

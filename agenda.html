@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f2">
+  <meta name="color-scheme" content="light dark">
+  <script src="tema.js?v=2"></script>
+  <meta
+    name="description"
+    content="Agenda de serviços ao altar da Matriz São Francisco de Assis: datas, horários, celebrações e ministros escalados, mês a mês."
+  >
+  <meta property="og:title" content="Agenda: MESCE · Paróquia São Francisco de Assis">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="agenda.html">
+  <meta property="og:description" content="Agenda de serviços ao altar da Matriz São Francisco de Assis: datas, horários, celebrações e ministros escalados, mês a mês.">
+  <meta property="og:image" content="mesce_logo.svg">
+  <meta property="og:image:alt" content="Logotipo do MESCE">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Agenda: MESCE · Paróquia São Francisco de Assis">
+  <meta name="twitter:description" content="Datas, horários, celebrações e ministros escalados, mês a mês.">
+  <meta name="twitter:image" content="mesce_logo.svg">
+  <link rel="canonical" href="agenda.html">
+  <title>Agenda: MESCE · Paróquia São Francisco de Assis</title>
+  <link rel="icon" type="image/svg+xml" href="mesce_logo.svg">
+  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="agenda.css?v=3">
+  <noscript>
+    <style>
+      #agenda-carregando { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="marca" href="index.html">
+        <img
+          class="marca__logo"
+          src="mesce_logo_cabecalho.svg"
+          alt="Logotipo do MESCE — Ministros Extraordinários da Sagrada Comunhão"
+          width="50"
+          height="71"
+        >
+        <span class="marca__texto">
+          <span class="marca__nome">MESCE</span>
+          <span class="marca__paroquia">
+            Diocese de Picos<br>
+            Paróquia São Francisco de Assis<br>
+            Junco, Picos, Piauí
+          </span>
+        </span>
+      </a>
+
+      <nav class="destaques-navegacao" aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-botao"
+          id="menu-botao"
+          aria-expanded="false"
+          aria-controls="menu-lista"
+        >
+          <svg class="menu-icones-abrir" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg class="menu-icones-fechar" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+        <ul class="menu-lista" id="menu-lista">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="ministros.html">Ministros</a></li>
+          <li><a href="agenda.html" aria-current="page">Agenda</a></li>
+          <li class="menu-item--submenu">
+            <a href="formacao.html">Formação</a>
+            <button
+              type="button"
+              class="submenu-botao"
+              aria-expanded="false"
+              aria-controls="submenu-formacao"
+              aria-label="Abrir submenu de Formação"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <ul class="submenu" id="submenu-formacao" aria-label="Partes da Formação">
+              <li><a href="formacao.html#parte-a-espiritualidade-do-mesce">Espiritualidade</a></li>
+              <li><a href="formacao.html#parte-o-servico-do-mesce">Serviço</a></li>
+              <li><a href="formacao.html#parte-a-pratica-liturgica-e-pastoral-do-mesce">Prática</a></li>
+            </ul>
+          </li>
+          <li><a href="documentos.html">Documentos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão de tema (lua/sol) -->
+      <button
+        type="button"
+        class="theme-toggle"
+        aria-label="Alternar entre modo claro e escuro"
+        aria-pressed="false"
+        data-theme-toggle
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg
+          style="display: none"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="pagina-topo container agenda-topo" aria-labelledby="titulo-agenda">
+      <div class="agenda-topo__intro">
+        <h1 id="titulo-agenda">Agenda de serviços ao altar</h1>
+        <p class="pagina-topo__texto">
+          A programação mensal das celebrações, organizada dia a dia: horários,
+          celebrações e os ministros escalados para cada serviço.
+        </p>
+
+        <p class="agenda-topo__meta">
+          <span class="agenda-topo__meta-item">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/>
+              <circle cx="12" cy="10" r="2.6"/>
+            </svg>
+            <span id="agenda-local">Matriz São Francisco de Assis</span>
+          </span>
+          <span class="agenda-topo__meta-item">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3.2 1.9"/>
+            </svg>
+            Horário de Picos · America/Fortaleza
+          </span>
+        </p>
+      </div>
+
+      <aside class="agenda-proxima" id="agenda-proxima" hidden aria-labelledby="agenda-proxima-rotulo">
+        <div class="agenda-proxima__topo">
+          <p class="agenda-proxima__rotulo" id="agenda-proxima-rotulo">Próxima celebração</p>
+          <span class="agenda-proxima__marca" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M12 3v18M6.5 9h11"/>
+            </svg>
+          </span>
+        </div>
+        <div class="agenda-proxima__miolo">
+          <p class="agenda-proxima__data" id="agenda-proxima-data"></p>
+          <p class="agenda-proxima__nome" id="agenda-proxima-nome"></p>
+        </div>
+        <div class="agenda-proxima__rodape">
+          <span class="agenda-proxima__hora" id="agenda-proxima-hora"></span>
+          <span class="agenda-proxima__ministros" id="agenda-proxima-ministros"></span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="secao container agenda-secao" aria-labelledby="programacao-titulo">
+      <h2 id="programacao-titulo" class="somente-leitor">Programação mensal</h2>
+
+      <div class="agenda-barra">
+        <div class="agenda-barra__identidade">
+          <h2 class="agenda-barra__titulo" id="agenda-mes-atual" aria-live="polite">Agenda</h2>
+          <p class="agenda-barra__contexto">Programação do mês</p>
+          <p class="agenda-barra__resumo" id="agenda-resumo"></p>
+        </div>
+
+        <div class="agenda-controles" id="agenda-controles" hidden>
+          <div class="agenda-controles__navegacao" role="group" aria-label="Navegação por mês">
+            <button type="button" class="agenda-botao" id="agenda-anterior" aria-label="Mês anterior">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 6-6 6 6 6"/>
+              </svg>
+              <span class="agenda-botao__texto">Mês anterior</span>
+            </button>
+            <button type="button" class="agenda-botao agenda-botao--atual" id="agenda-hoje" aria-label="Voltar ao mês atual">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="2"/>
+                <path d="M8 3v4M16 3v4M3 10h18"/>
+                <path d="m9 15 2 2 4-4"/>
+              </svg>
+              <span class="agenda-botao__texto">Mês atual</span>
+            </button>
+            <button type="button" class="agenda-botao" id="agenda-proximo" aria-label="Mês posterior">
+              <span class="agenda-botao__texto">Mês posterior</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 6 6 6-6 6"/>
+              </svg>
+            </button>
+          </div>
+
+          <button type="button" class="agenda-botao agenda-botao--imprimir imprimir-ocultar" id="agenda-imprimir" aria-label="Imprimir este mês">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="14" width="12" height="7"/>
+              <path d="M6 17H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/>
+              <path d="M8 3h8a2 2 0 0 1 2 2v3H6V5a2 2 0 0 1 2-2Z"/>
+            </svg>
+            <span class="agenda-botao__texto">Imprimir</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="agenda-legenda imprimir-ocultar" id="agenda-legenda">
+        <span class="legenda-item" id="legenda-hoje" hidden>
+          <span class="legenda-amostra legenda-amostra--hoje" aria-hidden="true"></span>
+          Dia atual
+        </span>
+        <span class="legenda-item" id="legenda-proxima" hidden>
+          <span class="legenda-amostra legenda-amostra--proxima" aria-hidden="true"></span>
+          Próxima celebração
+        </span>
+      </div>
+
+      <div id="agenda-carregando" class="estado agenda-estado" role="status">
+        <p class="estado__titulo">Carregando agenda…</p>
+      </div>
+
+      <noscript>
+        <div class="estado">
+          <p class="estado__titulo">JavaScript necessário</p>
+          <p>Ative o JavaScript no navegador para consultar a agenda mensal.</p>
+        </div>
+      </noscript>
+
+      <div id="agenda-lista"></div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape">
+    <section class="music-player" role="region" aria-label="Player de músicas">
+      <div class="music-player__faixa">
+        <span class="music-player__selo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 18V5l11-2v13M9 10l11-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>
+        </span>
+        <div class="music-player__info" aria-live="polite">
+          <span class="music-player__rotulo">Agora tocando</span>
+          <span class="music-player__titulo" id="music-titulo">—</span>
+          <span class="music-player__artista" id="music-artista"></span>
+        </div>
+      </div>
+      <div class="music-player__controles">
+        <button type="button" class="music-player__botao music-player__botao--play" id="music-play" aria-label="Tocar" title="Tocar/Parar (Shift+Alt+Space)">
+          <svg class="music-player__icone-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="music-player__icone-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 6h12v12H6z"/></svg>
+        </button>
+      </div>
+      <div class="music-player__volume">
+        <button type="button" class="music-player__botao music-player__botao--volume" id="music-volume-btn" aria-label="Silenciar/ativar som" title="Mute (Shift+Alt+M)">
+          <svg class="music-player__icone-volume" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+          <svg class="music-player__icone-mudo" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+        </button>
+        <input type="range" class="music-player__volume-slider" id="music-volume" min="0" max="1" step="0.05" value="0.7" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
+      </div>
+      <span class="music-player__estado" id="music-status" role="status" aria-live="polite">Pronto para ouvir</span>
+    </section>
+
+    <div class="container rodape__interno">
+      <div class="rodape__marca">
+        <span class="rodape__selo" aria-hidden="true">
+          <img class="rodape__logo" src="mesce_logo.svg" alt="" width="36" height="53">
+        </span>
+        <div>
+          <p class="rodape__titulo">MESCE · Ministros Extraordinários da Sagrada Comunhão</p>
+          <p>Paróquia São Francisco de Assis · Junco, Picos, PI</p>
+          <p class="rodape__credito">Criação: <a href="https://www.instagram.com/jonasfp17/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Jonas Pereira, @jonasfp17 (abre em nova aba)">Jonas Pereira / @jonasfp17</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="comum.js?v=11"></script>
+  <script src="radio-config.js?v=1"></script>
+  <script src="music-player.js?v=10"></script>
+  <script src="agenda.js?v=2"></script>
+</body>
+</html>

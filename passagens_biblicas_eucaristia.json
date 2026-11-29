@@ -1,0 +1,663 @@
+{
+  "titulo": "150 passagens bíblicas sobre a Eucaristia (Tradução CNBB)",
+  "idioma": "pt-BR",
+  "total_frases": 150,
+  "credito": {
+    "traducao": "Bíblia Sagrada — Tradução Oficial da CNBB",
+    "solicitante": "Jonas — CatolicaWeb Picos",
+    "data_criacao": "2026-11-13",
+    "observacao": "Passagens bíblicas da Tradução Oficial da CNBB selecionadas e organizadas segundo as categorias originais sobre a Eucaristia."
+  },
+  "categorias": [
+    {
+      "nome": "Presença Real",
+      "frases": [
+        {
+          "id": 1,
+          "texto": "Enquanto comiam, Jesus tomou o pão, pronunciou a bênção, partiu-o, deu-o aos discípulos e disse: 'Tomai e comei, isto é o meu corpo'.\nMt 26,26"
+        },
+        {
+          "id": 2,
+          "texto": "Em seguida, pegou o cálice, deu graças, passou-o a eles e disse: 'Bebei dele todos, pois isto é o meu sangue da Aliança, que é derramado por muitos para o perdão dos pecados'.\nMt 26,27-28"
+        },
+        {
+          "id": 3,
+          "texto": "Enquanto comiam, Jesus tomou o pão, pronunciou a bênção, partiu-o e deu-o a eles, dizendo: 'Tomai, isto é o meu corpo'.\nMc 14,22"
+        },
+        {
+          "id": 4,
+          "texto": "Depois, pegou um cálice, deu graças, passou-o a eles e todos beberam. E disse-lhes: 'Isto é o meu sangue da Aliança, que é derramado por muitos'.\nMc 14,23-24"
+        },
+        {
+          "id": 5,
+          "texto": "Em seguida, tomou um pão, deu graças, partiu-o e deu-o a eles, dizendo: 'Isto é o meu corpo, que é dado por vós. Fazei isto em memória de mim'.\nLc 22,19"
+        },
+        {
+          "id": 6,
+          "texto": "Depois da ceia, fez o mesmo com o cálice, dizendo: 'Este cálice é a Nova Aliança no meu sangue, que é derramado por vós'.\nLc 22,20"
+        },
+        {
+          "id": 7,
+          "texto": "Eu sou o pão vivo que desceu do céu. Quem comer deste pão viverá eternamente. E o pão que eu darei é a minha carne, entregue pela vida do mundo.\nJo 6,51"
+        },
+        {
+          "id": 8,
+          "texto": "Em verdade, em verdade, vos digo: se não comerdes a carne do Filho do Homem e não beberdes o seu sangue, não tereis a vida em vós.\nJo 6,53"
+        },
+        {
+          "id": 9,
+          "texto": "Quem come a minha carne e bebe o meu sangue tem a vida eterna, e eu o ressuscitarei no último dia.\nJo 6,54"
+        },
+        {
+          "id": 10,
+          "texto": "Pois a minha carne é verdadeira comida e o meu sangue é verdadeira bebida.\nJo 6,55"
+        },
+        {
+          "id": 11,
+          "texto": "Quem come a minha carne e bebe o meu sangue permanece em mim, e eu nele.\nJo 6,56"
+        },
+        {
+          "id": 12,
+          "texto": "O cálice da bênção, que abençoamos, não é comunhão com o sangue de Cristo? O pão, que partimos, não é comunhão com o corpo de Cristo?\n1Cor 10,16"
+        },
+        {
+          "id": 13,
+          "texto": "O Senhor Jesus, na noite em que foi entregue, tomou o pão, deu graças, partiu-o e disse: 'Isto é o meu corpo, que é dado por vós. Fazei isto em memória de mim'.\n1Cor 11,23-24"
+        },
+        {
+          "id": 14,
+          "texto": "Do mesmo modo, após a ceia, tomou também o cálice, dizendo: 'Este cálice é a Nova Aliança no meu sangue. Todas as vezes que dele beberdes, fazei-o em memória de mim'.\n1Cor 11,25"
+        },
+        {
+          "id": 15,
+          "texto": "Eis que estou convosco todos os dias, até o fim dos tempos.\nMt 28,20"
+        }
+      ]
+    },
+    {
+      "nome": "Sacrifício e Memorial",
+      "frases": [
+        {
+          "id": 16,
+          "texto": "Todas as vezes que comerdes deste pão e beberdes deste cálice, anunciais a morte do Senhor, até que ele venha.\n1Cor 11,26"
+        },
+        {
+          "id": 17,
+          "texto": "Melquisedec, rei de Salém, trouxe pão e vinho; ele era sacerdote do Deus Altíssimo e abençoou Abrão.\nGn 14,18-19"
+        },
+        {
+          "id": 18,
+          "texto": "Este dia será para vós um memorial; vós o celebrareis como festa para o Senhor, através das gerações: é um decreto perpétuo.\nEx 12,14"
+        },
+        {
+          "id": 19,
+          "texto": "Moisés pegou o sangue, aspergiu com ele o povo e disse: 'Este é o sangue da aliança que o Senhor fez convosco, segundo todas estas palavras'.\nEx 24,8"
+        },
+        {
+          "id": 20,
+          "texto": "Pois, desde o nascer do sol até o poente, o meu nome é grande entre as nações, e em todo lugar se oferece ao meu nome um sacrifício de incenso e uma oblação pura.\nMl 1,11"
+        },
+        {
+          "id": 21,
+          "texto": "Pois nossa Páscoa, Cristo, já foi imolada. Celebremos, pois, a festa!\n1Cor 5,7-8"
+        },
+        {
+          "id": 22,
+          "texto": "Cristo entrou uma vez por todas no santuário, não com o sangue de bodes e bezerros, mas com o próprio sangue, obtendo-nos uma redenção eterna.\nHb 9,12"
+        },
+        {
+          "id": 23,
+          "texto": "Quanto mais o sangue de Cristo — que pelo Espírito eterno se ofereceu a si mesmo a Deus como vítima sem mancha — purificará a nossa consciência das obras mortas, para servirmos ao Deus vivo!\nHb 9,14"
+        },
+        {
+          "id": 24,
+          "texto": "É nessa vontade que fomos santificados, pela oferenda do corpo de Jesus Cristo, feita uma vez por todas.\nHb 10,10"
+        },
+        {
+          "id": 25,
+          "texto": "Com uma única oferenda, ele tornou perfeitos para sempre os que estão sendo santificados.\nHb 10,14"
+        },
+        {
+          "id": 26,
+          "texto": "No dia seguinte, João viu Jesus aproximar-se dele e disse: 'Eis o Cordeiro de Deus, que tira o pecado do mundo'.\nJo 1,29"
+        },
+        {
+          "id": 27,
+          "texto": "Ninguém tira a minha vida, mas eu a dou livremente. Tenho o poder de entregá-la e o poder de retomá-la.\nJo 10,18"
+        },
+        {
+          "id": 28,
+          "texto": "Cristo nos amou e se entregou por nós a Deus, como oferenda e sacrifício de suave odor.\nEf 5,2"
+        },
+        {
+          "id": 29,
+          "texto": "Tu és sacerdote eternamente, segundo a ordem de Melquisedec!\nSl 110,4"
+        },
+        {
+          "id": 30,
+          "texto": "Vós sabeis que fostes resgatados da vida fútil herdada de vossos pais, não por meio de coisas perecíveis, como prata ou ouro, mas pelo precioso sangue de Cristo, como de um cordeiro sem defeito e sem mancha.\n1Pd 1,18-19"
+        }
+      ]
+    },
+    {
+      "nome": "Comunhão",
+      "frases": [
+        {
+          "id": 31,
+          "texto": "Assim como o Pai, que vive, me enviou e eu vivo pelo Pai, também aquele que de mim se alimenta viverá por mim.\nJo 6,57"
+        },
+        {
+          "id": 32,
+          "texto": "Quem come deste pão viverá eternamente.\nJo 6,58"
+        },
+        {
+          "id": 33,
+          "texto": "Tomai e reparti entre vós.\nLc 22,17"
+        },
+        {
+          "id": 34,
+          "texto": "O Senhor é meu pastor; nada me faltará. Em verdes pastagens me faz repousar; para águas tranquilas me conduz.\nSl 23,1-2"
+        },
+        {
+          "id": 35,
+          "texto": "Preparas uma mesa para mim à vista dos meus inimigos; unges com óleo minha cabeça, e meu cálice transborda.\nSl 23,5"
+        },
+        {
+          "id": 36,
+          "texto": "Provai e vede como o Senhor é bom! Feliz o homem que nele se abriga!\nSl 34,9"
+        },
+        {
+          "id": 37,
+          "texto": "Enche de bens a tua existência, e a tua juventude se renova como a da águia.\nSl 103,5"
+        },
+        {
+          "id": 38,
+          "texto": "Vinde, comei do meu pão e bebei do vinho que misturei!\nPr 9,5"
+        },
+        {
+          "id": 39,
+          "texto": "Eles eram perseverantes no ensinamento dos apóstolos, na comunhão fraterna, na fração do pão e nas orações.\nAt 2,42"
+        },
+        {
+          "id": 40,
+          "texto": "Permanecei em mim, e eu permanecerei em vós. Como o ramo não pode dar fruto por si mesmo, se não permanecer na videira, assim também vós, se não permanecerdes em mim.\nJo 15,4"
+        },
+        {
+          "id": 41,
+          "texto": "Eu sou a videira; vós, os ramos. Quem permanece em mim e eu nele, esse dá muito fruto; porque sem mim nada podeis fazer.\nJo 15,5"
+        },
+        {
+          "id": 42,
+          "texto": "Eis que estou à porta e bato: se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e cearei com ele, e ele comigo.\nAp 3,20"
+        },
+        {
+          "id": 43,
+          "texto": "Ao vencedor darei do maná escondido.\nAp 2,17"
+        },
+        {
+          "id": 44,
+          "texto": "Então a sabedoria disse: 'Comei meu pão, bebei o vinho que preparei; abandonai a insensatez e vivereis, e andai pelo caminho da inteligência'.\nPr 9,5-6"
+        },
+        {
+          "id": 45,
+          "texto": "Saciam-se com a fartura da tua casa, e tu lhes dás de beber na torrente das tuas delícias.\nSl 36,9"
+        }
+      ]
+    },
+    {
+      "nome": "Adoração",
+      "frases": [
+        {
+          "id": 46,
+          "texto": "Vinde, adoremos e prostremo-nos, ajoelhemo-nos diante do Senhor que nos criou!\nSl 95,6"
+        },
+        {
+          "id": 47,
+          "texto": "Exaltai o Senhor, nosso Deus, e prostrai-vos diante do escabelo de seus pés: ele é santo!\nSl 99,5"
+        },
+        {
+          "id": 48,
+          "texto": "Ao entrar na casa, viram o menino com Maria, sua mãe. Prostrando-se, o homenagearam.\nMt 2,11"
+        },
+        {
+          "id": 49,
+          "texto": "Tomé respondeu: 'Meu Senhor e meu Deus!'\nJo 20,28"
+        },
+        {
+          "id": 50,
+          "texto": "Jesus lhe disse: 'Creste, porque me viste? Bem-aventurados os que creram sem terem visto!'\nJo 20,29"
+        },
+        {
+          "id": 51,
+          "texto": "Vinde a mim, todos vós que estais cansados e carregados de fardos, e eu vos darei descanso.\nMt 11,28"
+        },
+        {
+          "id": 52,
+          "texto": "Não pudestes vigiar nem uma hora comigo?\nMt 26,40"
+        },
+        {
+          "id": 53,
+          "texto": "Uma só coisa peço ao Senhor, e é o que procuro: habitar na casa do Senhor todos os dias da minha vida, para admirar a beleza do Senhor e contemplar o seu santuário.\nSl 27,4"
+        },
+        {
+          "id": 54,
+          "texto": "Como são amáveis as tuas moradas, Senhor dos exércitos! Minha alma suspira e desfalece pelos átrios do Senhor.\nSl 84,2-3"
+        },
+        {
+          "id": 55,
+          "texto": "Para ti diz o meu coração: 'Procurai a minha face'. A tua face, Senhor, eu procuro!\nSl 27,8"
+        },
+        {
+          "id": 56,
+          "texto": "Em silêncio e na esperança estará a vossa força.\nIs 30,15"
+        },
+        {
+          "id": 57,
+          "texto": "Digno é o Cordeiro, que foi imolado, de receber o poder, a riqueza, a sabedoria, a força, a honra, a glória e o louvor!\nAp 5,12"
+        },
+        {
+          "id": 58,
+          "texto": "Ao que está sentado no trono e ao Cordeiro, o louvor, a honra, a glória e o poder pelos séculos dos séculos!\nAp 5,13"
+        },
+        {
+          "id": 59,
+          "texto": "Para que ao nome de Jesus todo joelho se dobre nos céus, na terra e nos infernos.\nFl 2,10"
+        },
+        {
+          "id": 60,
+          "texto": "A ti, ó Deus, o meu louvor na grande assembleia; cumprirei os meus votos diante dos que o temem.\nSl 22,26"
+        }
+      ]
+    },
+    {
+      "nome": "Palavra e Mesa",
+      "frases": [
+        {
+          "id": 61,
+          "texto": "Não só de pão vive o homem, mas de toda palavra que sai da boca de Deus.\nMt 4,4"
+        },
+        {
+          "id": 62,
+          "texto": "E, começando por Moisés e percorrendo todos os Profetas, explicou-lhes o que se referia a ele em todas as Escrituras.\nLc 24,27"
+        },
+        {
+          "id": 63,
+          "texto": "Quando estava à mesa com eles, tomou o pão, pronunciou a bênção, partiu-o e deu a eles.\nLc 24,30"
+        },
+        {
+          "id": 64,
+          "texto": "Nesse momento, seus olhos se abriram e eles o reconheceram. Ele, porém, desapareceu da vista deles.\nLc 24,31"
+        },
+        {
+          "id": 65,
+          "texto": "Então disseram um ao outro: 'Não ardia o nosso coração quando ele nos falava pelo caminho, quando nos explicava as Escrituras?'\nLc 24,32"
+        },
+        {
+          "id": 66,
+          "texto": "E contaram o que tinha acontecido no caminho e como o tinham reconhecido ao partir o pão.\nLc 24,35"
+        },
+        {
+          "id": 67,
+          "texto": "A Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade.\nJo 1,14"
+        },
+        {
+          "id": 68,
+          "texto": "As palavras que vos falei são espírito e vida.\nJo 6,63"
+        },
+        {
+          "id": 69,
+          "texto": "Simão Pedro respondeu: 'Senhor, a quem iremos? Tu tens palavras de vida eterna'.\nJo 6,68"
+        },
+        {
+          "id": 70,
+          "texto": "Dá-nos hoje o nosso pão de cada dia.\nMt 6,11"
+        },
+        {
+          "id": 71,
+          "texto": "O pão nosso de cada dia dá-nos hoje.\nLc 11,3"
+        },
+        {
+          "id": 72,
+          "texto": "No primeiro dia da semana, estávamos reunidos para partir o pão.\nAt 20,7"
+        },
+        {
+          "id": 73,
+          "texto": "A palavra de Cristo habite em vós com toda a sua riqueza! Ensinai e admoestai uns aos outros com toda sabedoria; cantai a Deus, de todo o coração, salmos, hinos e cânticos espirituais, em ação de graças!\nCl 3,16"
+        },
+        {
+          "id": 74,
+          "texto": "Tua palavra é lâmpada para os meus pés e luz para o meu caminho.\nSl 119,105"
+        },
+        {
+          "id": 75,
+          "texto": "Ele enviou a sua palavra e os curou, livrou-os da sepultura.\nSl 107,20"
+        }
+      ]
+    },
+    {
+      "nome": "Pão da Vida",
+      "frases": [
+        {
+          "id": 76,
+          "texto": "Em verdade, em verdade, vos digo: não foi Moisés quem vos deu o pão do céu; é meu Pai que vos dá o verdadeiro pão do céu.\nJo 6,32"
+        },
+        {
+          "id": 77,
+          "texto": "Pois o pão de Deus é aquele que desce do céu e dá vida ao mundo.\nJo 6,33"
+        },
+        {
+          "id": 78,
+          "texto": "Disseram-lhe então: 'Senhor, dá-nos sempre desse pão'.\nJo 6,34"
+        },
+        {
+          "id": 79,
+          "texto": "Jesus lhes disse: 'Eu sou o pão da vida. Quem vem a mim nunca mais terá fome, e quem crê em mim nunca mais terá sede'.\nJo 6,35"
+        },
+        {
+          "id": 80,
+          "texto": "Eu sou o pão da vida.\nJo 6,48"
+        },
+        {
+          "id": 81,
+          "texto": "Vossos pais comeram o maná no deserto e morreram. Este é o pão que desce do céu, para que não morra quem dele comer.\nJo 6,49-50"
+        },
+        {
+          "id": 82,
+          "texto": "Trabalhai, não pelo alimento que se perde, mas pelo alimento que permanece até a vida eterna, e que o Filho do Homem vos dará.\nJo 6,27"
+        },
+        {
+          "id": 83,
+          "texto": "O Senhor disse a Moisés: 'Eis que farei chover pão do céu para vós'.\nEx 16,4"
+        },
+        {
+          "id": 84,
+          "texto": "Moisés disse-lhes: 'Este é o pão que o Senhor vos dá para comer'.\nEx 16,15"
+        },
+        {
+          "id": 85,
+          "texto": "Tu os nutriste com o alimento dos anjos e, sem fadiga, lhes enviaste do céu um pão já preparado, dotado de todo sabor e adaptado ao gosto de cada um.\nSb 16,20"
+        },
+        {
+          "id": 86,
+          "texto": "Deu-lhes de comer o pão do céu; o homem comeu o pão dos anjos, mandou-lhes comida em abundância.\nSl 78,24-25"
+        },
+        {
+          "id": 87,
+          "texto": "Olhou e viu junto à sua cabeceira um pão assado sobre pedras quentes e uma bilha de água. Comeu, bebeu e tornou a deitar-se.\n1Rs 19,6"
+        },
+        {
+          "id": 88,
+          "texto": "O anjo do Senhor voltou pela segunda vez, tocou-o e disse: 'Levanta-te e come, pois o caminho é superior às tuas forças'.\n1Rs 19,7"
+        },
+        {
+          "id": 89,
+          "texto": "Ele se levantou, comeu e bebeu e, sustentado por aquela comida, caminhou quarenta dias e quarenta noites até o Horeb, o monte de Deus.\n1Rs 19,8"
+        },
+        {
+          "id": 90,
+          "texto": "Todos comeram e ficaram saciados, e recolheram doze cestos cheios dos pedaços que sobraram.\nMt 14,20"
+        }
+      ]
+    },
+    {
+      "nome": "Unidade da Igreja",
+      "frases": [
+        {
+          "id": 91,
+          "texto": "Porque há um só pão, nós, embora muitos, somos um só corpo, pois todos participamos desse único pão.\n1Cor 10,17"
+        },
+        {
+          "id": 92,
+          "texto": "Todos nós, judeus ou gregos, escravos ou livres, fomos batizados em um único Espírito, para formarmos um único corpo, e a todos nós foi dado beber de um único Espírito.\n1Cor 12,13"
+        },
+        {
+          "id": 93,
+          "texto": "Vós sois o corpo de Cristo e, individualmente, membros desse corpo.\n1Cor 12,27"
+        },
+        {
+          "id": 94,
+          "texto": "Há um só corpo e um só Espírito, assim como é uma só a esperança da vocação a que fostes chamados; há um só Senhor, uma só fé, um só batismo.\nEf 4,4-5"
+        },
+        {
+          "id": 95,
+          "texto": "A multidão dos fiéis era um só coração e uma só alma.\nAt 4,32"
+        },
+        {
+          "id": 96,
+          "texto": "Todos os dias, unânimes, frequentavam o templo, partiam o pão pelas casas e tomavam a refeição com alegria e simplicidade de coração.\nAt 2,46"
+        },
+        {
+          "id": 97,
+          "texto": "Portanto, meus irmãos, quando vos reunis para a ceia, esperai uns pelos outros.\n1Cor 11,33"
+        },
+        {
+          "id": 98,
+          "texto": "Para que todos sejam um, como tu, Pai, estás em mim e eu em ti. Que também eles estejam em nós, para que o mundo creia que tu me enviaste.\nJo 17,21"
+        },
+        {
+          "id": 99,
+          "texto": "Eu lhes dei a glória que me deste, para que sejam um, como nós somos um: eu neles e tu em mim, para que sejam perfeitos na unidade.\nJo 17,22-23"
+        },
+        {
+          "id": 100,
+          "texto": "Não abandonemos a nossa assembleia, como é costume de alguns; antes, exortemo-nos mutuamente, tanto mais quanto vedes aproximar-se o Dia.\nHb 10,25"
+        },
+        {
+          "id": 101,
+          "texto": "Assim também nós, embora muitos, somos um só corpo em Cristo e, cada um por sua vez, membros uns dos outros.\nRm 12,5"
+        },
+        {
+          "id": 102,
+          "texto": "Vede como é bom e agradável os irmãos viverem unidos!\nSl 133,1"
+        },
+        {
+          "id": 103,
+          "texto": "Onde dois ou três estiverem reunidos em meu nome, eu estou ali, no meio deles.\nMt 18,20"
+        },
+        {
+          "id": 104,
+          "texto": "Acolhei-vos uns aos outros, como também Cristo nos acolheu, para a glória de Deus.\nRm 15,7"
+        },
+        {
+          "id": 105,
+          "texto": "A paz de Cristo reine em vossos corações, à qual fostes chamados para formar um só corpo. E sede agradecidos!\nCl 3,15"
+        }
+      ]
+    },
+    {
+      "nome": "Missão e Caridade",
+      "frases": [
+        {
+          "id": 106,
+          "texto": "Então levantou-se da mesa, tirou o manto, pegou uma toalha e amarrou-a na cintura. Depois derramou água numa bacia e começou a lavar os pés dos discípulos e a enxugá-los com a toalha com que estava cingido.\nJo 13,4-5"
+        },
+        {
+          "id": 107,
+          "texto": "Ora, se eu, o Senhor e Mestre, vos lavei os pés, também vós deveis lavar os pés uns aos outros.\nJo 13,14"
+        },
+        {
+          "id": 108,
+          "texto": "Dei-vos o exemplo, para que façais a mesma coisa que eu fiz.\nJo 13,15"
+        },
+        {
+          "id": 109,
+          "texto": "Eu vos dou um novo mandamento: amai-vos uns aos outros. Como eu vos amei, assim também vós deveis amar-vos uns aos outros.\nJo 13,34"
+        },
+        {
+          "id": 110,
+          "texto": "Nisto todos conhecerão que sois meus discípulos: se tiverdes amor uns pelos outros.\nJo 13,35"
+        },
+        {
+          "id": 111,
+          "texto": "Dai-lhes vós mesmos de comer!\nMt 14,16"
+        },
+        {
+          "id": 112,
+          "texto": "Pois eu estava com fome e me destes de comer; estava com sede e me destes de beber; era forasteiro e me acolhestes.\nMt 25,35"
+        },
+        {
+          "id": 113,
+          "texto": "Em verdade vos digo, todas as vezes que fizestes isso a um destes mais pequenos, que são meus irmãos, foi a mim que o fizestes!\nMt 25,40"
+        },
+        {
+          "id": 114,
+          "texto": "Não é repartir o teu pão com o faminto, acolher em casa os pobres sem abrigo, vestir aquele que vês nu e não te esconderes daquele que é tua própria carne?\nIs 58,7"
+        },
+        {
+          "id": 115,
+          "texto": "Nisto conhecemos o amor: Cristo deu a sua vida por nós. Portanto, também nós devemos dar a vida pelos irmãos.\n1Jo 3,16"
+        },
+        {
+          "id": 116,
+          "texto": "Filhinhos, não amemos só com palavras e de boca, mas com ações e de verdade!\n1Jo 3,18"
+        },
+        {
+          "id": 117,
+          "texto": "Não vos esqueçais da beneficência e da comunhão de bens, pois são estes os sacrifícios que agradam a Deus.\nHb 13,16"
+        },
+        {
+          "id": 118,
+          "texto": "Por meio dele, pois, ofereçamos a Deus, sem cessar, um sacrifício de louvor, isto é, o fruto dos lábios que confessam o seu nome.\nHb 13,15"
+        },
+        {
+          "id": 119,
+          "texto": "Ide, portanto, e fazei que todas as nações se tornem discípulos, batizando-as em nome do Pai, e do Filho, e do Espírito Santo.\nMt 28,19"
+        },
+        {
+          "id": 120,
+          "texto": "Se alguém possuir bens deste mundo e, vendo o seu irmão passar necessidade, fechar-lhe o coração, como permanecerá nele o amor de Deus?\n1Jo 3,17"
+        }
+      ]
+    },
+    {
+      "nome": "Preparação e Reverência",
+      "frases": [
+        {
+          "id": 121,
+          "texto": "Portanto, todo aquele que comer o pão ou beber o cálice do Senhor indignamente será réu do corpo e do sangue do Senhor.\n1Cor 11,27"
+        },
+        {
+          "id": 122,
+          "texto": "Examine-se, pois, cada um a si mesmo, e assim coma deste pão e beba deste cálice.\n1Cor 11,28"
+        },
+        {
+          "id": 123,
+          "texto": "Pois quem come e bebe sem discernir o corpo, come e bebe a própria condenação.\n1Cor 11,29"
+        },
+        {
+          "id": 124,
+          "texto": "Portanto, se estiveres para trazer a tua oferta ao altar e ali te lembrares de que o teu irmão tem alguma coisa contra ti, deixa a tua oferta ali diante do altar e vai primeiro reconciliar-te com o teu irmão; depois, vem apresentar a tua oferta.\nMt 5,23-24"
+        },
+        {
+          "id": 125,
+          "texto": "O centurião respondeu: 'Senhor, eu não sou digno de que entres em minha casa. Dize uma só palavra e o meu empregado ficará curado'.\nMt 8,8"
+        },
+        {
+          "id": 126,
+          "texto": "Quem poderá subir o monte do Senhor? Quem poderá ficar de pé no seu lugar santo? O homem de mãos limpas e coração puro.\nSl 24,3-4"
+        },
+        {
+          "id": 127,
+          "texto": "Lavo na inocência as minhas mãos e ando ao redor do teu altar, Senhor.\nSl 26,6"
+        },
+        {
+          "id": 128,
+          "texto": "Ó Deus, cria em mim um coração puro, e renova dentro de mim um espírito firme!\nSl 51,12"
+        },
+        {
+          "id": 129,
+          "texto": "O sacrifício que agrada a Deus é um espírito contrito; um coração contrito e humilhado, ó Deus, não desprezarás!\nSl 51,19"
+        },
+        {
+          "id": 130,
+          "texto": "Guarda o teu pé quando fores à casa de Deus. Aproximar-se para ouvir vale mais que o sacrifício oferecido pelos insensatos.\nEcl 4,17"
+        },
+        {
+          "id": 131,
+          "texto": "O Senhor, porém, está no seu santo templo: cale-se diante dele toda a terra!\nHab 2,20"
+        },
+        {
+          "id": 132,
+          "texto": "Tira as sandálias dos pés, porque o lugar em que estás é uma terra santa.\nEx 3,5"
+        },
+        {
+          "id": 133,
+          "texto": "Por isso, recebendo um reino inabalável, conservemos a graça, pela qual sirvamos a Deus de modo que lhe agrade, com reverência e temor.\nHb 12,28"
+        },
+        {
+          "id": 134,
+          "texto": "Santificai-vos hoje, porque amanhã o Senhor fará maravilhas no meio de vós.\nJs 3,5"
+        },
+        {
+          "id": 135,
+          "texto": "Cingi os rins e conservai as lâmpadas acesas. Sede como homens que esperam o seu senhor voltar da festa de casamento, para lhe abrir imediatamente a porta, logo que chegar e bater.\nLc 12,35-36"
+        }
+      ]
+    },
+    {
+      "nome": "Esperança e Vida Cotidiana",
+      "frases": [
+        {
+          "id": 136,
+          "texto": "Em verdade vos digo: desde agora não beberei mais deste fruto da videira até aquele dia em que beberei o vinho novo convosco no Reino de meu Pai.\nMt 26,29"
+        },
+        {
+          "id": 137,
+          "texto": "Pois eu vos digo: nunca mais a comerei até que ela se cumpra no Reino de Deus.\nLc 22,16"
+        },
+        {
+          "id": 138,
+          "texto": "Pois eu vos digo: desde agora não beberei mais do fruto da videira até que venha o Reino de Deus.\nLc 22,18"
+        },
+        {
+          "id": 139,
+          "texto": "Feliz aquele que comer o pão no Reino de Deus!\nLc 14,15"
+        },
+        {
+          "id": 140,
+          "texto": "O Senhor dos exércitos preparará, sobre este monte, para todos os povos, um banquete de carnes gordas, um banquete de vinhos finos.\nIs 25,6"
+        },
+        {
+          "id": 141,
+          "texto": "Ele eliminará a morte para sempre. O Senhor Deus enxugará as lágrimas de todas as faces.\nIs 25,8"
+        },
+        {
+          "id": 142,
+          "texto": "Nunca mais terão fome, nem sede; não os atingirá o sol, nem calor algum. Pois o Cordeiro, que está no meio do trono, será o seu pastor e os conduzirá às fontes das águas da vida.\nAp 7,16-17"
+        },
+        {
+          "id": 143,
+          "texto": "Escreve: 'Bem-aventurados os convidados para a ceia das núpcias do Cordeiro!'\nAp 19,9"
+        },
+        {
+          "id": 144,
+          "texto": "Por que gastar dinheiro com aquilo que não é pão, e o vosso salário com aquilo que não sacia? Ouvi-me com atenção e comereis o que é bom, e vos deleitareis com manjares suculentos.\nIs 55,2"
+        },
+        {
+          "id": 145,
+          "texto": "Os olhos de todos esperam em ti, e tu lhes dás o alimento no tempo certo.\nSl 145,15"
+        },
+        {
+          "id": 146,
+          "texto": "Abres a tua mão e sacias de bom grado todo ser vivo.\nSl 145,16"
+        },
+        {
+          "id": 147,
+          "texto": "Em todas as circunstâncias, dai graças, pois esta é a vontade de Deus a vosso respeito, em Cristo Jesus.\n1Ts 5,18"
+        },
+        {
+          "id": 148,
+          "texto": "Que o Senhor vos conceda encontrar a paz.\nRt 1,9"
+        },
+        {
+          "id": 149,
+          "texto": "O Espírito e a Esposa dizem: 'Vem!' Quem ouve diga também: 'Vem!' Quem tem sede venha, e quem quiser receba de graça a água da vida.\nAp 22,17"
+        },
+        {
+          "id": 150,
+          "texto": "Aquele que atesta estas coisas diz: 'Sim, venho em breve!' Amém! Vem, Senhor Jesus!\nAp 22,20"
+        }
+      ]
+    }
+  ]
+}
